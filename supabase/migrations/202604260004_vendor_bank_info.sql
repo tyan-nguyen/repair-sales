@@ -1,0 +1,15 @@
+alter table public.vendors
+  add column if not exists bank_info text,
+  add column if not exists contact_email text,
+  add column if not exists contact_phone text,
+  add column if not exists contact_title text,
+  add column if not exists payment_term_code text,
+  add column if not exists payment_terms text,
+  add column if not exists credit_days integer,
+  add column if not exists credit_limit numeric(18,2),
+  add column if not exists legal_representative text,
+  add column if not exists payable_account_code text,
+  add column if not exists bank_name text,
+  add column if not exists bank_account_name text,
+  add column if not exists bank_account_number text,
+  add column if not exists bank_branch text;
